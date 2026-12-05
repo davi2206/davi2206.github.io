@@ -66,6 +66,7 @@ Good luck, and have fun!
 ## TLDR; Milestones reached
 | Date  | Goal              | Note                                     |
 | ----- | ----              | ----                                     |
+| 05/12 | 5K walks          | Wasawasa hytten                          |
 | 14/11 | 5K walks          | Wasawasa hytten                          |
 | 29/10 | 5K walks          | Wasawasa hytten                          |
 | 21/10 | Read Books        | The Subtle Art of not Giving a F*ck      |
