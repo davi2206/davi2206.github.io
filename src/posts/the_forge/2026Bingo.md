@@ -66,6 +66,7 @@ Good luck, and have fun!
 ## TLDR; Milestones reached
 | Date  | Goal              | Note                                     |
 | ----- | ----              | ----                                     |
+| 24/12 | Read Books        | Julebestiariet                           |
 | 20/12 | 5K walks          | Round the City                           |
 | 05/12 | 5K walks          | Wasawasa hytten                          |
 | 14/11 | 5K walks          | Wasawasa hytten                          |
