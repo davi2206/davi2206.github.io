@@ -54,3 +54,7 @@ One full diagonal line. It can be either way <br>
 #### X-factor: 
 Both diagonals, creating an X <br>
 {% image "assets/images/post-images/2027_reading_challenge/The X.png", "Reading Bingo Board 2027" %}
+
+#### Big Plus: 
+Middle row, and middle column, creating a big + sign <br>
+{% image "assets/images/post-images/2027_reading_challenge/Big Plus.png", "Reading Bingo Board 2027" %}
