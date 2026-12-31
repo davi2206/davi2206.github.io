@@ -20,7 +20,7 @@ I am hoping to see at least a few people reading along, and joining the challeng
 ## Rules
 To keep it fair there will be a few, simple rules to follow. <br/>
 First of, we will only be counting books that are started and finished in 2027. If you are reading a book now, and finish it next year, or you are working on a book that you can't finish before the years end, we won't count those. So plan accordingly. <br/>
-We will also only count books over ~150 pages and they have to be books, not comics. All reading is of course encouraged, it just won't count towards the competition. Other than that, the type of books you choose is pretty open. Weather it be fantasy, fairytales, horror, chick-flicks, self-help, romance or biographies, is up to you. 
+We will also only count books over 100 pages and they have to be books, not comics. All reading is of course encouraged, it just won't count towards the competition. Other than that, the type of books you choose is pretty open. Weather it be fantasy, fairytales, horror, chick-flicks, self-help, romance or biographies, is up to you. 
 
 
 ## Bingo Board
