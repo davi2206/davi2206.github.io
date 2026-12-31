@@ -66,6 +66,8 @@ Good luck, and have fun!
 ## TLDR; Milestones reached
 | Date  | Goal              | Note                                     |
 | ----- | ----              | ----                                     |
+| 31/12 | Read Books        | Slangens Gave                            |
+| 31/12 | NorthLore Posts   | 2027 Reading Challenge                   |
 | 30/12 | Read Books        | Black Beauty                             |
 | 24/12 | Read Books        | Julebestiariet                           |
 | 20/12 | 5K walks          | Round the City                           |
